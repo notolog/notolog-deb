@@ -34,7 +34,7 @@ on:
   workflow_dispatch:
     inputs:
       version_override:
-        description: "Application tag (e.g., v1.2.5). Leave empty for latest release."
+        description: "Application tag (e.g., v1.2.6). Leave empty for latest release."
         required: false
         default: ""
       ubuntu_series:
@@ -69,7 +69,7 @@ concurrency:
 env:
   APP_GIT_REPOSITORY: "notolog/notolog"
   APP_RELEASES_URL: "https://api.github.com/repos/notolog/notolog/releases"
-  APP_RELEASE_COMMIT: "72bf5dce32bd1d3a6a7614c5cf64e7ca8bdaa39b"
+  APP_RELEASE_COMMIT: "ad1b854a000831c2130220df8540a063d9fe5582"
   PACKAGE_NAME: "notolog-editor"
 
 jobs:
@@ -150,7 +150,7 @@ jobs:
           fi
 
       - name: Set up Python
-        uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.14"
           check-latest: true
@@ -158,8 +158,8 @@ jobs:
       - name: Install Python dependencies
         run: |
           python3 --version
-          python3 -m pip install --upgrade "pip==26.2.2"
-          python3 -m pip install "reuse==6.2.0"
+          python3 -m pip install --upgrade "pip==26.3"
+          python3 -m pip install "reuse==6.3.0"
 
       - name: Install build dependencies
         run: |
@@ -438,7 +438,7 @@ jobs:
 
       - name: Preserve source artifacts
         if: ${{ always() && hashFiles('source-package/*_source.changes') != '' }}
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: source-package-${{ env.PACKAGE_VERSION }}
           path: source-package/
