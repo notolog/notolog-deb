@@ -6,7 +6,7 @@ set -Eeuo pipefail
 # SPDX-License-Identifier: MIT
 
 readonly PYINSTALLER_VERSION="6.22.3"
-readonly PIP_VERSION="26.2.2"
+readonly PIP_VERSION="26.3"
 readonly POETRY_CORE_VERSION="2.5.0"
 readonly BUILD_VERSION="1.6.1"
 readonly PIP_LICENSES_VERSION="5.5.5"

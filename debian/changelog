@@ -1,3 +1,12 @@
+notolog (1.2.6-1ubuntu1) resolute; urgency=medium
+
+  * Update Notolog Editor to version 1.2.6.
+  * Refresh the View mode layout as remote images finish loading.
+  * Improve heading spacing and caret contrast in the editor.
+  * Use Python-Markdown 3.11.4 and NumPy 2.5.5.
+
+ -- Vadim Bakhrenkov <vadim@notolog.app>  Sun, 29 Nov 2026 00:00:00 +0000
+
 notolog (1.2.5-1ubuntu1) resolute; urgency=medium
 
   * Update Notolog Editor to version 1.2.5.
