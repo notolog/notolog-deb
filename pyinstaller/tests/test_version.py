@@ -7,8 +7,8 @@ Build scripts and packaging for the Notolog Editor Debian release.
 File Details:
 - Purpose: Test executable version checks used by release builds.
 
-Repository: https://github.com/notolog/notolog-debian
-App Repository: https://github.com/notolog/notolog-editor
+Repository: https://github.com/notolog/notolog-deb
+App Repository: https://github.com/notolog/notolog
 Website: https://notolog.app
 
 Author: Vadim Bakhrenkov

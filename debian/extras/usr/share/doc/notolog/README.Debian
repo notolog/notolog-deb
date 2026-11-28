@@ -5,7 +5,7 @@ This is the Debian package for Notolog Editor - an open-source Markdown editor w
 
 Official website: https://notolog.com
 Online documentation: https://notolog.app
-Upstream project: https://github.com/notolog/notolog-editor
+Upstream project: https://github.com/notolog/notolog
 
 Package Notes
 -------------
@@ -42,7 +42,7 @@ Developer & Build Info
 
 Source and build instructions are maintained in the packaging repository:
 
-    https://github.com/notolog/notolog-debian
+    https://github.com/notolog/notolog-deb
 
 The package installs a native PyInstaller one-file binary as /usr/bin/notolog.
 
@@ -58,11 +58,11 @@ Support & Feedback
 
 To report packaging issues, visit:
 
-    https://github.com/notolog/notolog-debian/issues
+    https://github.com/notolog/notolog-deb/issues
 
 For application bugs or feature requests:
 
-    https://github.com/notolog/notolog-editor/issues
+    https://github.com/notolog/notolog/issues
 
 Text-to-Speech
 --------------

@@ -1,7 +1,7 @@
 # Security Policy
 
 This document covers security for the **Debian package builder** repository.
-For application security, see the [main application repository](https://github.com/notolog/notolog-editor/blob/main/SECURITY.md).
+For application security, see the [main application repository](https://github.com/notolog/notolog/blob/main/SECURITY.md).
 
 ## Supported Versions
 
@@ -19,7 +19,7 @@ For application security, see the [main application repository](https://github.c
 
 Report security vulnerabilities by:
 
-1. Go to the [Security tab](https://github.com/notolog/notolog-debian/security) of this repository
+1. Go to the [Security tab](https://github.com/notolog/notolog-deb/security) of this repository
 2. Click "Report a vulnerability"
 3. Provide detailed information about the vulnerability
 

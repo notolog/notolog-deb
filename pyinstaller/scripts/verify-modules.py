@@ -8,8 +8,8 @@ Build scripts and packaging for the Notolog Editor Debian release.
 File Details:
 - Purpose: Verify that every bundled AI backend is importable before freezing.
 
-Repository: https://github.com/notolog/notolog-debian
-App Repository: https://github.com/notolog/notolog-editor
+Repository: https://github.com/notolog/notolog-deb
+App Repository: https://github.com/notolog/notolog
 Website: https://notolog.app
 
 Author: Vadim Bakhrenkov
