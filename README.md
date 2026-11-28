@@ -1,8 +1,8 @@
 # Debian Package Builder for Notolog Editor
 
-[![GitHub Release](https://img.shields.io/github/v/release/notolog/notolog-debian)](https://github.com/notolog/notolog-debian) [![GitHub License](https://img.shields.io/github/license/notolog/notolog-debian?color=yellow)](https://github.com/notolog/notolog-debian/blob/main/LICENSE) [![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/notolog/notolog-debian/build.yaml?color=green)](https://github.com/notolog/notolog-debian/actions/workflows/build.yaml)
+[![GitHub Release](https://img.shields.io/github/v/release/notolog/notolog-deb)](https://github.com/notolog/notolog-deb) [![GitHub License](https://img.shields.io/github/license/notolog/notolog-deb?color=yellow)](https://github.com/notolog/notolog-deb/blob/main/LICENSE) [![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/notolog/notolog-deb/build.yaml?color=green)](https://github.com/notolog/notolog-deb/actions/workflows/build.yaml)
 
-An isolated build repository for generating `.deb` packages for [Notolog Editor](https://github.com/notolog/notolog-editor) - a Python-powered Markdown editor featuring an integrated AI assistant, on-device LLM support, and optional file encryption.
+An isolated build repository for generating `.deb` packages for [Notolog Editor](https://github.com/notolog/notolog) - a Python-powered Markdown editor featuring an integrated AI assistant, on-device LLM support, and optional file encryption.
 
 ```
 ▒█▄░▒█ ▒█▀▀▀▄ ▀▀█▀▀ ▒█▀▀▀▄ ▒█░░░ ▒█▀▀▀▄ ▒█▀▀█░
@@ -14,8 +14,8 @@ This repo contains build scripts, CI/CD workflows, and Debian packaging files us
 
 - 🌐 **Official site**: https://notolog.com
 - 📚 **Documentation**: https://notolog.app
-- 📦 **Main app repo**: https://github.com/notolog/notolog-editor
-- 🛠️ **This builder repo**: https://github.com/notolog/notolog-debian
+- 📦 **Main app repo**: https://github.com/notolog/notolog
+- 🛠️ **This builder repo**: https://github.com/notolog/notolog-deb
 - 🗃️ **PPA packages**: https://launchpad.net/~notolog/+archive/ubuntu/ppa
 - ⚖️ **License**: MIT License
 
@@ -99,7 +99,7 @@ builder tag cannot silently select a different native ABI.
 Clone the matching application release into `src/`, then run the builder from the
 repository root:
 ```bash
-git clone --depth 1 --branch v1.2.5 https://github.com/notolog/notolog-editor.git src
+git clone --depth 1 --branch v1.2.5 https://github.com/notolog/notolog.git src
 ./pyinstaller/build.sh
 ```
 
@@ -136,8 +136,8 @@ specific performance, size, or hardware requirements.
 
 Application and builder tags have different purposes:
 
-* `notolog-editor` uses the upstream application tag, for example `v1.2.5`.
-* `notolog-debian` uses the full Debian version, for example
+* `notolog/notolog` uses the upstream application tag, for example `v1.2.5`.
+* `notolog/notolog-deb` uses the full Debian version, for example
   `v1.2.5-1ubuntu1`.
 
 The builder workflow requires its release tag to equal the version in
@@ -412,7 +412,7 @@ Refer to `.github/workflows/build.yaml` for details and step-by-step instruction
 
 ## Contributing
 
-See [CONTRIBUTING.md](https://github.com/notolog/notolog-debian/blob/main/CONTRIBUTING.md) for guidelines.
+See [CONTRIBUTING.md](https://github.com/notolog/notolog-deb/blob/main/CONTRIBUTING.md) for guidelines.
 
 ## Licensing
 

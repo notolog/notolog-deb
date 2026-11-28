@@ -25,9 +25,9 @@
   </description>
   <launchable type="desktop-id">notolog.desktop</launchable>
   <url type="homepage">https://notolog.com</url>
-  <url type="bugtracker">https://github.com/notolog/notolog-editor/issues</url>
+  <url type="bugtracker">https://github.com/notolog/notolog/issues</url>
   <url type="help">https://notolog.app</url>
-  <url type="vcs-browser">https://github.com/notolog/notolog-editor</url>
+  <url type="vcs-browser">https://github.com/notolog/notolog</url>
   <developer id="app.notolog">
     <name>Vadim Bakhrenkov</name>
   </developer>
@@ -120,7 +120,7 @@
   <screenshots>
     <screenshot type="default">
       <caption>Notolog Editor main window</caption>
-      <image>https://raw.githubusercontent.com/notolog/notolog-editor/refs/heads/main/docs/assets/images/ui/notolog-ui-example.png</image>
+      <image>https://raw.githubusercontent.com/notolog/notolog/refs/heads/main/docs/assets/images/ui/notolog-ui-example.png</image>
     </screenshot>
   </screenshots>
   <categories>

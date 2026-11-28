@@ -9,8 +9,8 @@ Build scripts and packaging for the Notolog Editor Debian release.
 File Details:
 - Purpose: Fail a release build when its PyInstaller archive is unsafe or incompatible.
 
-Repository: https://github.com/notolog/notolog-debian
-App Repository: https://github.com/notolog/notolog-editor
+Repository: https://github.com/notolog/notolog-deb
+App Repository: https://github.com/notolog/notolog
 Website: https://notolog.app
 
 Author: Vadim Bakhrenkov

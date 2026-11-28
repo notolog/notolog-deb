@@ -2,14 +2,14 @@
 
 Thank you for your interest in contributing to the Notolog Debian package builder!
 
-This repository contains the build scripts and Debian packaging files for [Notolog Editor](https://github.com/notolog/notolog-editor).
+This repository contains the build scripts and Debian packaging files for [Notolog Editor](https://github.com/notolog/notolog).
 
 ## How to Contribute
 
 ### Reporting Issues
 
 - **Build issues**: Open an issue in this repository
-- **Application bugs**: Report to [notolog-editor issues](https://github.com/notolog/notolog-editor/issues)
+- **Application bugs**: Report to [Notolog issues](https://github.com/notolog/notolog/issues)
 
 ### Pull Requests
 
@@ -41,8 +41,8 @@ This repository contains the build scripts and Debian packaging files for [Notol
 
 ```bash
 # Clone the repository
-git clone https://github.com/notolog/notolog-debian.git
-cd notolog-debian
+git clone https://github.com/notolog/notolog-deb.git
+cd notolog-deb
 
 # Install build dependencies
 sudo apt-get install build-essential zlib1g-dev debhelper devscripts lintian libegl1 libportaudio2
@@ -60,7 +60,7 @@ On an Ubuntu 22.04 amd64 build host, populate `src/` from a Git revision so
 untracked application files cannot enter the package:
 
 ```bash
-APP_REPOSITORY=/absolute/path/to/notolog-editor
+APP_REPOSITORY=/absolute/path/to/notolog
 test ! -e src
 mkdir src
 git -C "$APP_REPOSITORY" archive --format=tar v1.2.5 | tar -x -C src
@@ -115,5 +115,5 @@ By contributing, you agree that your contributions will be licensed under the MI
 
 ---
 
-**Main Application**: https://github.com/notolog/notolog-editor
-**This Repository**: https://github.com/notolog/notolog-debian
+**Main Application**: https://github.com/notolog/notolog
+**This Repository**: https://github.com/notolog/notolog-deb

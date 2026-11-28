@@ -1,7 +1,7 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: Notolog
-Source: https://github.com/notolog/notolog-editor
-Upstream-Contact: https://github.com/notolog/notolog-editor/issues
+Source: https://github.com/notolog/notolog
+Upstream-Contact: https://github.com/notolog/notolog/issues
 
 Files: *
 Copyright: (c) 2024-2026 Vadim Bakhrenkov

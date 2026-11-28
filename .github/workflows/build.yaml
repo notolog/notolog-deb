@@ -1,7 +1,7 @@
 # Debian Package Builder for Notolog Editor
 # Build scripts and packaging for the Notolog Editor Debian release.
 #
-# Repository: https://github.com/notolog/notolog-debian
+# Repository: https://github.com/notolog/notolog-deb
 # License: MIT License
 #
 # SPDX-FileCopyrightText: 2025-2026 Vadim Bakhrenkov
@@ -28,8 +28,8 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  APP_GIT_REPOSITORY: "notolog/notolog-editor"
-  APP_RELEASES_URL: "https://api.github.com/repos/notolog/notolog-editor/releases"
+  APP_GIT_REPOSITORY: "notolog/notolog"
+  APP_RELEASES_URL: "https://api.github.com/repos/notolog/notolog/releases"
   APP_RELEASE_COMMIT: "72bf5dce32bd1d3a6a7614c5cf64e7ca8bdaa39b"
   PACKAGE_NAME: "notolog-editor"
 

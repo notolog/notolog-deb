@@ -3,7 +3,7 @@
 #
 # Debian PyInstaller build script for Notolog Editor (onefile mode).
 #
-# Repository: https://github.com/notolog/notolog-debian
+# Repository: https://github.com/notolog/notolog-deb
 # License: MIT License
 #
 # SPDX-FileCopyrightText: 2025-2026 Vadim Bakhrenkov
