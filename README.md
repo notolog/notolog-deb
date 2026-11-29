@@ -1,6 +1,7 @@
 # Debian Package Builder for Notolog Editor
 
-[![GitHub Release](https://img.shields.io/github/v/release/notolog/notolog-deb)](https://github.com/notolog/notolog-deb) [![GitHub License](https://img.shields.io/github/license/notolog/notolog-deb?color=yellow)](https://github.com/notolog/notolog-deb/blob/main/LICENSE) [![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/notolog/notolog-deb/build.yaml?color=green)](https://github.com/notolog/notolog-deb/actions/workflows/build.yaml)
+[![GitHub Release](https://img.shields.io/github/v/release/notolog/notolog-deb)](https://github.com/notolog/notolog-deb/releases/latest) [![GitHub License](https://img.shields.io/github/license/notolog/notolog-deb?color=yellow)](https://github.com/notolog/notolog-deb/blob/main/LICENSE) [![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/notolog/notolog-deb/build.yaml?color=green)](https://github.com/notolog/notolog-deb/actions/workflows/build.yaml)
+[![Ubuntu PPA](https://img.shields.io/badge/Ubuntu-PPA-E95420?logo=ubuntu&logoColor=white)](https://launchpad.net/~notolog/+archive/ubuntu/ppa/+packages)
 
 An isolated build repository for generating `.deb` packages for [Notolog Editor](https://github.com/notolog/notolog) - a Python-powered Markdown editor featuring an integrated AI assistant, on-device LLM support, and optional file encryption.
 
@@ -55,13 +56,29 @@ version also runs the complete application build and bundle checks; an existing
 version reuses the accepted build. The configured Launchpad owner and PPA must be
 available for both modes so the workflow can check for an existing archive.
 
-GitHub release builds are native for each architecture: `amd64` is built on Ubuntu
-22.04 and targets Ubuntu 22.04 or newer; `arm64` is built on Ubuntu 24.04 and targets
-Ubuntu 24.04 or newer. The PPA remains an `amd64`-only binary-repack workflow because
-its source upload carries the architecture-specific PyInstaller executable produced
-by the Ubuntu 22.04 workflow runner. Launchpad rebuilds the Debian package around
-that executable; it does not recompile the application. GitHub's native release
-builds are the authoritative standalone package artifacts.
+The PPA publishes `amd64` packages. Its source upload carries the
+architecture-specific PyInstaller executable from the Ubuntu 22.04 runner.
+Launchpad assembles the Debian package around that executable.
+
+### Install a standalone `.deb`
+
+Debian release [v1.2.6-1ubuntu1](https://github.com/notolog/notolog-deb/releases/tag/v1.2.6-1ubuntu1)
+packages [Notolog v1.2.6](https://github.com/notolog/notolog/releases/tag/v1.2.6).
+Both GitHub release packages are built natively.
+
+| Architecture | Ubuntu | Download |
+| --- | --- | --- |
+| `amd64` | 22.04 or newer | [notolog_1.2.6-1ubuntu1_amd64.deb](https://github.com/notolog/notolog-deb/releases/download/v1.2.6-1ubuntu1/notolog_1.2.6-1ubuntu1_amd64.deb) |
+| `arm64` | 24.04 or newer | [notolog_1.2.6-1ubuntu1_arm64.deb](https://github.com/notolog/notolog-deb/releases/download/v1.2.6-1ubuntu1/notolog_1.2.6-1ubuntu1_arm64.deb) |
+
+Download [SHA256SUMS](https://github.com/notolog/notolog-deb/releases/download/v1.2.6-1ubuntu1/SHA256SUMS)
+into the same directory as your package, then verify and install it.
+
+```bash
+package="notolog_1.2.6-1ubuntu1_$(dpkg --print-architecture).deb"
+sha256sum --check --ignore-missing SHA256SUMS &&
+  sudo apt install "./$package"
+```
 
 ---
 
@@ -163,6 +180,10 @@ For a release:
 4. Run the same Launchpad workflow with `dry_run` disabled. Check acceptance for
    each selected series after transfer. Launchpad's binary builds may remain
    queued independently of the upload workflow.
+5. Download both `.deb` files from the tagged
+   [Build Debian Package](https://github.com/notolog/notolog-deb/actions/workflows/build.yaml)
+   run. Generate `SHA256SUMS` with `sha256sum` from those files and attach all
+   three files to the GitHub release for the builder tag.
 
 Each source-package version and upstream archive is immutable. To update Debian
 packaging, increase the Debian revision or `ppa_revision`; the workflow still
