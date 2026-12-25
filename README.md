@@ -95,13 +95,18 @@ Essential packages required to perform the build:
 sudo apt-get install build-essential zlib1g-dev debhelper devscripts lintian libegl1 libportaudio2
 ```
 
+On a minimal Ubuntu installation, install the Qt runtime libraries listed in
+[debian/control](debian/control) and the host GLib runtime before building.
+
 #### Python
 
-Release builds use Python 3.14.10 or a newer Python 3.14 maintenance release with
+Release builds use Python 3.14.11 or a newer Python 3.14 maintenance release with
 `venv` support. The build preflight also accepts patched stable Python 3.11–3.13;
 select another interpreter with `PYTHON_BIN`. The selected application's dependency
 requirements and all native compatibility and package checks still apply.
-The patch-level minimums follow the [upstream security releases](https://discuss.python.org/t/109576).
+The patch-level minimums follow the upstream security releases for
+[Python 3.11–3.13](https://discuss.python.org/t/109576) and
+[Python 3.14](https://docs.python.org/3.14/whatsnew/changelog.html#python-3-14-11-final).
 
 `build.sh` creates a builder-owned virtual environment and installs the pinned
 PyInstaller and Python build tools;
@@ -116,7 +121,9 @@ builder tag cannot silently select a different native ABI.
 Clone the matching application release into `src/`, then run the builder from the
 repository root:
 ```bash
-git clone --depth 1 --branch v1.2.6 https://github.com/notolog/notolog.git src
+debian_version=$(dpkg-parsechangelog -S Version)
+app_version=${debian_version#*:}
+git clone --depth 1 --branch "v${app_version%%-*}" https://github.com/notolog/notolog.git src
 ./pyinstaller/build.sh
 ```
 

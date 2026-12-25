@@ -30,7 +30,7 @@ concurrency:
 env:
   APP_GIT_REPOSITORY: "notolog/notolog"
   APP_RELEASES_URL: "https://api.github.com/repos/notolog/notolog/releases"
-  APP_RELEASE_COMMIT: "ad1b854a000831c2130220df8540a063d9fe5582"
+  APP_RELEASE_COMMIT: "dd9c039ab9fa280bd906efdf124b6e2668ceeadd"
   PACKAGE_NAME: "notolog-editor"
 
 jobs:
@@ -121,7 +121,7 @@ jobs:
       - name: Install Python dependencies
         run: |
           python3 --version
-          python3 -m pip install --upgrade "pip==26.3"
+          python3 -m pip install --upgrade "pip==26.3.1"
           python3 -m pip install "reuse==6.3.0"
 
       - name: Install build dependencies

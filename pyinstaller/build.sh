@@ -6,12 +6,12 @@ set -Eeuo pipefail
 # SPDX-License-Identifier: MIT
 
 readonly PYINSTALLER_VERSION="6.22.3"
-readonly PIP_VERSION="26.3"
+readonly PIP_VERSION="26.3.1"
 readonly POETRY_CORE_VERSION="2.5.0"
 readonly BUILD_VERSION="1.6.1"
 readonly PIP_LICENSES_VERSION="5.5.5"
 readonly PIP_AUDIT_VERSION="2.10.1"
-readonly LLAMA_CPP_PYTHON_VERSION="0.3.36"
+readonly LLAMA_CPP_PYTHON_VERSION="0.3.38"
 # Narrow exception for a transitive dependency that the application does not use.
 # The source guard below prevents the exception from covering future API use.
 readonly DISKCACHE_UNUSED_ADVISORY="PYSEC-2026-2447"

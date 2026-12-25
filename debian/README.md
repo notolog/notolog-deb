@@ -9,7 +9,7 @@ Install the required system build dependencies:
 sudo apt-get install build-essential devscripts debhelper lintian zlib1g-dev libegl1 libportaudio2
 ```
 
-Release builds use Python 3.14.10 or a newer Python 3.14 maintenance release.
+Release builds use Python 3.14.11 or a newer Python 3.14 maintenance release.
 The build preflight also accepts patched stable Python 3.11–3.13; the selected
 application's dependencies and native compatibility checks still apply.
 Python build dependencies are installed into the builder-owned `venv/` directory.
