@@ -1,3 +1,14 @@
+notolog (1.2.7-1ubuntu1) resolute; urgency=medium
+
+  * Improve caret contrast on Markdown table separators in the Nocturne theme.
+  * Preserve the cursor, scroll position, and undo history when changing themes in Edit mode.
+  * Bundle Qt for Python 6.12.1, qasync 0.29.1, and llama-cpp-python 0.3.38.
+  * Use Python-Markdown 3.11.5 and Pygments 2.21.1.
+  * Require Python 3.14.11 when building with Python 3.14 and bundle
+    cryptography 51.0.1.
+
+ -- Vadim Bakhrenkov <vadim@notolog.app>  Sat, 26 Dec 2026 00:00:00 +0000
+
 notolog (1.2.6-1ubuntu1) resolute; urgency=medium
 
   * Update Notolog Editor to version 1.2.6.

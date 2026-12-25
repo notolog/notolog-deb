@@ -4,12 +4,13 @@
 
 import sys
 
-# Security baseline: https://discuss.python.org/t/109576
+# Security baselines: https://discuss.python.org/t/109576
+# https://docs.python.org/3.14/whatsnew/changelog.html#python-3-14-11-final
 MINIMUM_VERSIONS = {
     (3, 11): (3, 11, 18),
     (3, 12): (3, 12, 16),
     (3, 13): (3, 13, 18),
-    (3, 14): (3, 14, 10),
+    (3, 14): (3, 14, 11),
 }
 
 

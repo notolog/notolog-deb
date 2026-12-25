@@ -17,6 +17,7 @@
     <ul>
       <li>Clean, distraction-free Markdown editing</li>
       <li>AI assistant with on-device LLM support (ONNX, llama.cpp)</li>
+      <li>Local text-to-speech with a compatible runtime and speech models</li>
       <li>File encryption for sensitive notes</li>
       <li>Syntax highlighting and live preview</li>
       <li>Multi-language support</li>
@@ -34,6 +35,20 @@
   <update_contact>dev@notolog.app</update_contact>
   <content_rating type="oars-1.1" />
   <releases>
+    <release version="1.2.7" date="2026-12-26">
+      <description>
+        <p>
+          Improved caret contrast on Markdown table separators in the Nocturne theme.
+          Preserved the cursor, scroll position, and undo history when changing themes in Edit mode.
+        </p>
+        <p>Updated dependencies for security and compatibility.</p>
+      </description>
+    </release>
+    <release version="1.2.6" date="2026-11-29">
+      <description>
+        <p>Improved View mode image layout, Markdown heading spacing, and caret contrast in Nocturne code comments.</p>
+      </description>
+    </release>
     <release version="1.2.5" date="2026-11-14">
       <description>
         <p>Go to line navigation, a Workspace hotkey reference, consistent heading spacing, and clearer speech actions.</p>

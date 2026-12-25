@@ -36,9 +36,9 @@ def load_runtime_cpu_backend():
     if not any(library_dir.glob("libggml-cpu-*.so")):
         return
 
-    ggml_path = library_dir / "libggml.so.0"
+    ggml_path = library_dir / "libggml.so.1"
     if not ggml_path.is_file():
-        raise RuntimeError("llama.cpp runtime is missing libggml.so.0")
+        raise RuntimeError(f"llama.cpp runtime is missing {ggml_path.name}")
 
     library = ctypes.CDLL(str(ggml_path))
     library.ggml_backend_load_all_from_path.argtypes = [ctypes.c_char_p]
